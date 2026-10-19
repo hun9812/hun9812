@@ -1,16 +1,17 @@
 # Hun Namgung
 
-Undergraduate at Sungkyunkwan University. I study machine learning and computer vision, and work mainly with Python and C.
+I'm studying Computer Science & Engineering at Sungkyunkwan University. Most of my recent projects use Python, alongside coursework in C and C++. I'm interested in working with data and building tools that make repetitive tasks easier.
 
 ## Projects
 
-- [ESW](https://github.com/hun9812/ESW_project) — Vibration and current monitoring on an STM32-driven linear stage, with anomaly detection trained on normal runs.
-- [Homography](https://github.com/hun9812/CV_transformation_homography) — 2D image transformations, homography estimation, and RANSAC.
-- [Min–max–median queue](https://github.com/hun9812/Algorithm_minMaxMedianPriorityQueue) — A C implementation using an AVL tree with subtree counts.
+- [Options Radar](https://github.com/hun9812/options-radar) — A local stock and options dashboard with API data collection, SQLite storage, and an offline demo.
+- [ESW](https://github.com/hun9812/ESW_project) — Vibration and current monitoring on a linear stage, with anomaly detection using normal-operation data.
+- [RISC-V Spike Labs](https://github.com/hun9812/riscv-spike-labs) — Pipeline timing, hazard handling, and cache policies on Spike.
+- [ETF Risk Research](https://github.com/hun9812/etf-risk-research) — Experiments with ETF exposure rules and time-series validation.
+- [Homography](https://github.com/hun9812/CV_transformation_homography) — Image transformations and homography estimation with SVD and RANSAC.
+- [Min–max–median queue](https://github.com/hun9812/Algorithm_minMaxMedianPriorityQueue) — A priority queue implemented with an AVL tree in C.
 
-- [Options Radar](https://github.com/hun9812/options-radar) — A local stock and options dashboard with saved analysis, background jobs, and an offline demo.
-- [RISC-V Spike Labs](https://github.com/hun9812/riscv-spike-labs) — Pipeline cycle accounting, hazard handling, and cache replacement/write policies on Spike.
-- [ETF Risk Research](https://github.com/hun9812/etf-risk-research) — ETF exposure rules and time-series experiments, with tests for signal timing and transaction costs.
+Options Radar was developed with AI assistance. Its README explains the implementation, tests, and limitations.
 
 ## Study notes
 
