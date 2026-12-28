@@ -1,6 +1,6 @@
 # Hun Namgung
 
-I'm studying Computer Science & Engineering at Sungkyunkwan University and looking for a backend developer role. I build Python services that collect and check real-world data, and I use C and C++ in coursework and embedded projects.
+I'm studying Computer Science & Engineering at Sungkyunkwan University, with a focus on backend development. I build Python services that collect and check real-world data, and I use C and C++ in coursework and embedded projects.
 
 ## Projects
 
