@@ -1,11 +1,12 @@
 # Hun Namgung
 
-I'm studying Computer Science & Engineering at Sungkyunkwan University. Most of my recent projects use Python, alongside coursework in C and C++. I'm interested in working with data and building tools that make repetitive tasks easier.
+I'm studying Computer Science & Engineering at Sungkyunkwan University and looking for a backend developer role. I build Python services that collect and check real-world data, and I use C and C++ in coursework and embedded projects.
 
 ## Projects
 
+- [Incheon Airport wait times](https://github.com/hun9812/icn-airport-wait) — Collects departure wait times every 2 minutes and keeps the raw responses, with tests and a systemd timer.
+- [ESW](https://github.com/hun9812/ESW_project) — Vibration and current monitoring on a linear stage I built, with anomaly detection using normal-operation data.
 - [Options Radar](https://github.com/hun9812/options-radar) — A local stock and options dashboard with API data collection, SQLite storage, and an offline demo.
-- [ESW](https://github.com/hun9812/ESW_project) — Vibration and current monitoring on a linear stage, with anomaly detection using normal-operation data.
 - [RISC-V Spike Labs](https://github.com/hun9812/riscv-spike-labs) — Pipeline timing, hazard handling, and cache policies on Spike.
 - [ETF Risk Research](https://github.com/hun9812/etf-risk-research) — Experiments with ETF exposure rules and time-series validation.
 - [Homography](https://github.com/hun9812/CV_transformation_homography) — Image transformations and homography estimation with SVD and RANSAC.
@@ -15,4 +16,4 @@ Options Radar was developed with AI assistance. Its README explains the implemen
 
 ## Study notes
 
-[Kaggle](https://github.com/hun9812/kaggle_study) · [PyTorch](https://github.com/hun9812/pytorch-deep-learning) · [LeetCode](https://github.com/hun9812/leetcode_problems)
+[LeetCode](https://github.com/hun9812/leetcode_problems) · [PyTorch](https://github.com/hun9812/pytorch-deep-learning) · [Kaggle](https://github.com/hun9812/kaggle_study)
